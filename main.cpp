@@ -3,6 +3,14 @@
 
 const char kWindowTitle[] = "LC1B_32_ヤナイ_リョウマ_タイトル";
 
+enum GAMESCENE {
+	GAME_SCENE_TITLE,
+	GAME_SCENE_PLAY,
+	GAME_SCENE_GAMEOVER,
+	GAME_SCENE_GAMECLEAR,
+};
+int gameScene = GAME_SCENE_TITLE;
+
 // Windowsアプリでのエントリーポイント(main関数)
 int WINAPI WinMain(_In_ HINSTANCE, _In_opt_ HINSTANCE, _In_ LPSTR, _In_ int) {
 
@@ -26,6 +34,31 @@ int WINAPI WinMain(_In_ HINSTANCE, _In_opt_ HINSTANCE, _In_ LPSTR, _In_ int) {
 		/// ↓更新処理ここから
 		///
 
+		switch (gameScene) {
+		
+		case GAMESCENE::GAME_SCENE_TITLE: {
+			// タイトルシーンの処理
+			break;
+		}
+
+		case GAMESCENE::GAME_SCENE_PLAY: {
+			// プレイシーンの処理
+			break;
+		}
+
+		case GAMESCENE::GAME_SCENE_GAMEOVER: {
+			// ゲームオーバーシーンの処理
+			break;
+		}
+
+		case GAMESCENE::GAME_SCENE_GAMECLEAR: {
+			// ゲームクリアシーンの処理
+			break;
+		}
+
+		}
+
+
 		///
 		/// ↑更新処理ここまで
 		///
@@ -33,6 +66,31 @@ int WINAPI WinMain(_In_ HINSTANCE, _In_opt_ HINSTANCE, _In_ LPSTR, _In_ int) {
 		///
 		/// ↓描画処理ここから
 		///
+
+		switch (gameScene) {
+
+		case GAMESCENE::GAME_SCENE_TITLE: {
+			// タイトルシーンの描画処理
+			break;
+		}
+
+		case GAMESCENE::GAME_SCENE_PLAY: {
+			// プレイシーンの描画処理
+			break;
+		}
+
+		case GAMESCENE::GAME_SCENE_GAMEOVER: {
+			// ゲームオーバーシーンの描画処理
+			break;
+		}
+
+		case GAMESCENE::GAME_SCENE_GAMECLEAR: {
+			// ゲームクリアシーンの描画処理
+			break;
+		}
+
+		}
+
 
 		///
 		/// ↑描画処理ここまで
