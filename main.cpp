@@ -1,4 +1,5 @@
 #include <Novice.h>
+#include<math.h>
 
 const char kWindowTitle[] = "LC1B_32_ヤナイ_リョウマ_タイトル";
 
